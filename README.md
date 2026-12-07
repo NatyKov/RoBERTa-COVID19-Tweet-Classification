@@ -22,8 +22,25 @@ A research project focused on identifying informative COVID-19 tweets using Natu
 ## Technologies
 Python, TensorFlow, Hugging Face Transformers, Scikit-learn, Google Colab
 
-## Research Results
-Achieved an F1-score of **85.81%** on the test dataset.
+## Experimental Results
+
+### Model Performance Comparison
+
+![Model Comparison](results/model_comparison.png)
+
+### Test Performance
+
+![Test Metrics](results/test_metrics.png)
+
+### Confusion Matrix
+
+![Confusion Matrix](results/confusion_matrix.png)
+
+### Detailed Experimental Results
+
+[View Complete Experimental Results](results/README.md)
+
+[Download Research Results (Excel)](results/NLP_Research_Results.xlsx)
 
 ## Research Paper
 [Read the Full Research Paper (PDF)](paper/RoBERTa_COVID19_Research_Paper_Final.pdf)
