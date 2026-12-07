@@ -1,0 +1,4 @@
+Split,Informative,Uninformative,Total
+Training,3303,3697,7000
+Validation,472,528,1000
+Test,944,1056,2000

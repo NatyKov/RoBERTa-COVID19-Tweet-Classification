@@ -1,0 +1,8 @@
+Item,Source_or_Notes
+Training history,Original notebook: saved 20-epoch output
+Validation model comparison,Original research paper: Table 2
+Test performance,Original notebook: saved confusion matrix
+Dataset distribution,Original research paper: Table 1
+Test sample discrepancy,Paper reports 2000; notebook evaluates 2001. Cause not verified.
+Prediction probabilities,Unavailable in this export
+Model retraining,No models retrained

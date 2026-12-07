@@ -1,0 +1,2 @@
+Model,Test_Samples,Correct_Predictions,Incorrect_Predictions,Accuracy_Percent,Weighted_Precision_Percent,Weighted_Recall_Percent,Weighted_F1_Percent,Macro_F1_Percent,Informative_F1_Percent
+RoBERTa,2001,1691,310,84.507746,84.506983,84.507746,84.495153,84.436908,83.386924
